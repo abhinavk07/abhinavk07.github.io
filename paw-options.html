@@ -1,0 +1,179 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Paw options — pick a brand-fit paw</title>
+<style>
+  :root { color-scheme: light dark; }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0; padding: 32px 20px 80px;
+    font-family: -apple-system, BlinkMacSystemFont, Inter, sans-serif;
+    background: #FFFAF3;
+    color: #1F1A17;
+  }
+  h1 { font-size: 22px; margin: 0 0 8px; }
+  p.lead { margin: 0 0 32px; color: #6E6660; font-size: 14px; }
+  .grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 16px;
+  }
+  .card {
+    border-radius: 20px;
+    overflow: hidden;
+    background: #fff;
+    box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04);
+    border: 1px solid #EFE6DA;
+  }
+  .swatch {
+    height: 200px;
+    background: linear-gradient(135deg, #E86100 0%, #FFBA7D 100%);
+    display: flex; align-items: center; justify-content: center;
+    position: relative;
+  }
+  .swatch::before {
+    content: '';
+    position: absolute; inset: 0;
+    background: radial-gradient(60% 50% at 50% 40%, rgba(255,255,255,0.28) 0%, transparent 70%);
+  }
+  .swatch img, .swatch svg { position: relative; width: 108px; height: 108px; filter: drop-shadow(0 8px 20px rgba(0,0,0,0.22)); }
+  .meta { padding: 14px 16px 16px; }
+  .name { font-weight: 700; font-size: 15px; margin: 0 0 4px; }
+  .desc { font-size: 12px; color: #6E6660; line-height: 1.4; margin: 0; }
+  .tag {
+    display: inline-block; padding: 2px 8px; border-radius: 999px; font-size: 10px; font-weight: 700;
+    letter-spacing: 0.06em; text-transform: uppercase; margin-left: 6px;
+    background: #FFF1E0; color: #E86100; vertical-align: middle;
+  }
+  .tag.now { background: #f3ecd8; color: #6E6660; }
+</style>
+</head>
+<body>
+  <h1>Paw options — on the paywall background</h1>
+  <p class="lead">Same orange gradient as the real paywall. Pick the one that reads best.</p>
+
+  <div class="grid">
+    <!-- 1. CURRENT -->
+    <div class="card">
+      <div class="swatch"><img src="/fluent/paw-prints.png" alt="" /></div>
+      <div class="meta">
+        <p class="name">1. Fluent 3D <span class="tag now">Current</span></p>
+        <p class="desc">Microsoft's stock 3D paw. Dark navy/purple → fights the orange brand.</p>
+      </div>
+    </div>
+
+    <!-- 2. TWEMOJI -->
+    <div class="card">
+      <div class="swatch"><img src="/paw-options/twemoji.svg" alt="" /></div>
+      <div class="meta">
+        <p class="name">2. Twemoji</p>
+        <p class="desc">Twitter's flat vector paw. Slate blue — still cool-toned but flatter/simpler.</p>
+      </div>
+    </div>
+
+    <!-- 3. NOTO -->
+    <div class="card">
+      <div class="swatch"><img src="/paw-options/noto.svg" alt="" /></div>
+      <div class="meta">
+        <p class="name">3. Noto Emoji (Google)</p>
+        <p class="desc">Warm brown, more organic proportions. Feels animal-ish, not icon-ish.</p>
+      </div>
+    </div>
+
+    <!-- 4. OPENMOJI -->
+    <div class="card">
+      <div class="swatch"><img src="/paw-options/openmoji.svg" alt="" /></div>
+      <div class="meta">
+        <p class="name">4. OpenMoji</p>
+        <p class="desc">Outlined line-art. Reads more editorial / brand-neutral; low contrast on orange.</p>
+      </div>
+    </div>
+
+    <!-- 5. CUSTOM cream on orange -->
+    <div class="card">
+      <div class="swatch">
+        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <!-- Big pad -->
+          <ellipse cx="64" cy="82" rx="30" ry="26" fill="#FFF5E6"/>
+          <!-- toes -->
+          <ellipse cx="34" cy="50" rx="11" ry="14" fill="#FFF5E6"/>
+          <ellipse cx="52" cy="34" rx="11" ry="14" fill="#FFF5E6"/>
+          <ellipse cx="76" cy="34" rx="11" ry="14" fill="#FFF5E6"/>
+          <ellipse cx="94" cy="50" rx="11" ry="14" fill="#FFF5E6"/>
+        </svg>
+      </div>
+      <div class="meta">
+        <p class="name">5. Custom flat — cream on orange <span class="tag">On-brand</span></p>
+        <p class="desc">Single-color paw in cream. Maximum contrast + reads as intentional brand mark.</p>
+      </div>
+    </div>
+
+    <!-- 6. CUSTOM white -->
+    <div class="card">
+      <div class="swatch">
+        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <ellipse cx="64" cy="82" rx="30" ry="26" fill="#ffffff"/>
+          <ellipse cx="34" cy="50" rx="11" ry="14" fill="#ffffff"/>
+          <ellipse cx="52" cy="34" rx="11" ry="14" fill="#ffffff"/>
+          <ellipse cx="76" cy="34" rx="11" ry="14" fill="#ffffff"/>
+          <ellipse cx="94" cy="50" rx="11" ry="14" fill="#ffffff"/>
+        </svg>
+      </div>
+      <div class="meta">
+        <p class="name">6. Custom flat — pure white</p>
+        <p class="desc">Same silhouette in white. Sharper contrast, feels more corporate/premium.</p>
+      </div>
+    </div>
+
+    <!-- 7. CUSTOM soft-3D orange gradient -->
+    <div class="card">
+      <div class="swatch">
+        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="p3d" cx="35%" cy="30%" r="80%">
+              <stop offset="0%" stop-color="#FFFAF0"/>
+              <stop offset="55%" stop-color="#FFD5A5"/>
+              <stop offset="100%" stop-color="#C74E00"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="64" cy="82" rx="30" ry="26" fill="url(#p3d)"/>
+          <ellipse cx="34" cy="50" rx="11" ry="14" fill="url(#p3d)"/>
+          <ellipse cx="52" cy="34" rx="11" ry="14" fill="url(#p3d)"/>
+          <ellipse cx="76" cy="34" rx="11" ry="14" fill="url(#p3d)"/>
+          <ellipse cx="94" cy="50" rx="11" ry="14" fill="url(#p3d)"/>
+        </svg>
+      </div>
+      <div class="meta">
+        <p class="name">7. Custom soft-3D — warm gradient <span class="tag">On-brand</span></p>
+        <p class="desc">Warm cream-to-terra gradient with soft shadow. 3D-ish but tonal, not clashing.</p>
+      </div>
+    </div>
+
+    <!-- 8. CUSTOM deep-terra 3D -->
+    <div class="card">
+      <div class="swatch">
+        <svg viewBox="0 0 128 128" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+          <defs>
+            <radialGradient id="p8" cx="40%" cy="30%" r="80%">
+              <stop offset="0%" stop-color="#F58447"/>
+              <stop offset="60%" stop-color="#B84500"/>
+              <stop offset="100%" stop-color="#5A1A00"/>
+            </radialGradient>
+          </defs>
+          <ellipse cx="64" cy="82" rx="30" ry="26" fill="url(#p8)"/>
+          <ellipse cx="34" cy="50" rx="11" ry="14" fill="url(#p8)"/>
+          <ellipse cx="52" cy="34" rx="11" ry="14" fill="url(#p8)"/>
+          <ellipse cx="76" cy="34" rx="11" ry="14" fill="url(#p8)"/>
+          <ellipse cx="94" cy="50" rx="11" ry="14" fill="url(#p8)"/>
+        </svg>
+      </div>
+      <div class="meta">
+        <p class="name">8. Custom deep-terra 3D</p>
+        <p class="desc">Darker warm tones. Reads as chocolate/roast — sits inside the palette instead of on top.</p>
+      </div>
+    </div>
+
+  </div>
+</body>
+</html>

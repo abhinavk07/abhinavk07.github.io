@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <link rel="icon" type="image/svg+xml" href="/paw-icon.svg" />
+    <!-- Do NOT re-add `viewport-fit=cover`.
+         On iPhone 17 (and other notched devices) it inflates the layout
+         viewport past the visible bounds (window.innerWidth was 552pt
+         when the visible area was 402pt), causing every element to
+         overflow the right edge. Paired with StatusBar.overlaysWebView=false
+         in capacitor.config.ts and the width guards in index.css, this
+         keeps layout = visible bounds. -->
+    <!-- Allow pinch-to-zoom (WCAG 1.4.4). Inputs use 16px+ font-size
+         to suppress iOS Safari's focus-zoom, so we don't need the
+         accessibility-hostile maximum-scale=1 lock to prevent it. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#E86100" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="default" />
+    <meta name="apple-mobile-web-app-title" content="Pawly" />
+    <meta name="description" content="The health companion your pet deserves" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500&family=Nunito:wght@600;800&display=swap" rel="stylesheet" />
+    <link rel="preload" as="font" type="font/woff2" href="/fonts/pacifico-latin.woff2" crossorigin />
+    <title>Pawly — Pet Health & Community</title>
+    <script type="module" crossorigin src="/assets/index-DDE3oMp1.js"></script>
+    <link rel="stylesheet" crossorigin href="/assets/index-Ck-l22De.css">
+  <link rel="manifest" href="/manifest.webmanifest"><script id="vite-plugin-pwa:register-sw" src="/registerSW.js"></script></head>
+  <body>
+    <div id="root"></div>
+  </body>
+</html>

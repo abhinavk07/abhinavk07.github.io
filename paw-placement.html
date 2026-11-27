@@ -1,0 +1,108 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8" />
+<title>Paw placement — pick size + position</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; padding: 28px 20px 80px; font-family: -apple-system, Inter, sans-serif; color: #1F1A17; background: #FFFAF3; }
+  h1 { font-size: 22px; margin: 0 0 6px; }
+  p.lead { margin: 0 0 24px; color: #6E6660; font-size: 14px; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 16px; }
+  .card { border-radius: 20px; overflow: hidden; background: #fff; box-shadow: 0 1px 3px rgba(0,0,0,0.06), 0 8px 24px rgba(0,0,0,0.04); border: 1px solid #EFE6DA; }
+  .frame {
+    height: 340px;
+    background: linear-gradient(135deg, #E86100 0%, #FFBA7D 100%);
+    position: relative;
+    display: flex; flex-direction: column; align-items: center;
+  }
+  .frame::before { content: ''; position: absolute; inset: 0; background: radial-gradient(60% 45% at 50% 35%, rgba(255,255,255,0.28) 0%, transparent 70%); }
+  .paw { position: relative; z-index: 1; filter: drop-shadow(0 8px 18px rgba(0,0,0,0.18)); }
+  .pill {
+    position: relative; z-index: 1;
+    display: inline-flex; align-items: center; gap: 6px;
+    padding: 6px 12px; border-radius: 999px;
+    background: rgba(255,255,255,0.2); backdrop-filter: blur(8px);
+    border: 1px solid rgba(255,255,255,0.18);
+    color: #fff; font-weight: 800; font-size: 10px; letter-spacing: 0.15em;
+    margin-top: 8px;
+  }
+  .meta { padding: 12px 16px 16px; }
+  .name { font-weight: 700; font-size: 14px; margin: 0 0 4px; }
+  .spec { font-size: 12px; color: #6E6660; margin: 0; }
+  .tag { display: inline-block; padding: 1px 7px; border-radius: 999px; font-size: 10px; font-weight: 700; letter-spacing: 0.06em; text-transform: uppercase; margin-left: 6px; background: #f3ecd8; color: #6E6660; vertical-align: middle; }
+</style>
+</head>
+<body>
+  <h1>Paw placement — size + top-space combos</h1>
+  <p class="lead">Each card: same orange gradient as the paywall, paw + PAWLY PRO pill for context.</p>
+
+  <div class="grid">
+    <div class="card">
+      <div class="frame" style="padding-top: 40px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="132" height="132" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">A. Current <span class="tag">now</span></p>
+        <p class="spec">Size 132 · top-space 40</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="frame" style="padding-top: 60px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="160" height="160" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">B. Slightly bigger, slightly lower</p>
+        <p class="spec">Size 160 · top-space 60</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="frame" style="padding-top: 70px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="180" height="180" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">C. Bigger + more breathing room</p>
+        <p class="spec">Size 180 · top-space 70</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="frame" style="padding-top: 80px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="200" height="200" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">D. Bold hero</p>
+        <p class="spec">Size 200 · top-space 80</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="frame" style="padding-top: 100px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="220" height="220" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">E. Extra-large, pushed lower</p>
+        <p class="spec">Size 220 · top-space 100</p>
+      </div>
+    </div>
+
+    <div class="card">
+      <div class="frame" style="padding-top: 110px;">
+        <img class="paw" src="/fluent/paw-prints.svg" width="240" height="240" alt=""/>
+        <span class="pill">✧ PAWLY PRO</span>
+      </div>
+      <div class="meta">
+        <p class="name">F. Max scale</p>
+        <p class="spec">Size 240 · top-space 110</p>
+      </div>
+    </div>
+  </div>
+</body>
+</html>

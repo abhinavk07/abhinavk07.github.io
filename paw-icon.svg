@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- Pawly app icon: Heart Bloom. 1024x1024, full bleed, no rounded corners (iOS masks the icon itself). -->
+  <rect width="1024" height="1024" fill="#FFFFFF"/>
+  <!-- Artwork scaled 1.25x around its centre (512,510) so the mark fills more of the icon. -->
+  <g transform="translate(512 510) scale(1.25) translate(-512 -510)" style="isolation:isolate">
+    <!-- Heart pad: two overlapping translucent hearts -->
+    <path d="M512 800 C 410 725 290 640 290 535 C 290 462 345 415 405 415 C 452 415 490 442 512 482 C 534 442 572 415 619 415 C 679 415 734 462 734 535 C 734 640 614 725 512 800 Z"
+          fill="#FF9A3D" opacity="0.9" transform="translate(-40,40)" style="mix-blend-mode:multiply"/>
+    <path d="M512 800 C 410 725 290 640 290 535 C 290 462 345 415 405 415 C 452 415 490 442 512 482 C 534 442 572 415 619 415 C 679 415 734 462 734 535 C 734 640 614 725 512 800 Z"
+          fill="#F2545B" opacity="0.75" transform="translate(40,40)" style="mix-blend-mode:multiply"/>
+    <!-- Toes: amber, apricot, orange, rose -->
+    <ellipse cx="300" cy="350" rx="66" ry="80" fill="#FFC93C" opacity="0.9" style="mix-blend-mode:multiply"/>
+    <ellipse cx="430" cy="265" rx="68" ry="84" fill="#FFA24A" opacity="0.9" style="mix-blend-mode:multiply"/>
+    <ellipse cx="594" cy="265" rx="68" ry="84" fill="#F7743A" opacity="0.9" style="mix-blend-mode:multiply"/>
+    <ellipse cx="724" cy="350" rx="66" ry="80" fill="#FF7AA2" opacity="0.9" style="mix-blend-mode:multiply"/>
+  </g>
+</svg>
