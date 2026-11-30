@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="420" viewBox="0 0 600 420">
+  <rect width="600" height="420" fill="#F4EBDD"/>
+  <rect x="24" y="24" width="552" height="372" rx="10" fill="#FFFDF8" stroke="#C9B79C" stroke-width="2"/>
+  <text x="48" y="70" font-family="Helvetica, Arial, sans-serif" font-size="26" font-weight="700" fill="#2B2118">TRAILWISE · Wild Salmon &amp; Brown Rice</text>
+  <text x="48" y="98" font-family="Helvetica, Arial, sans-serif" font-size="15" fill="#6B5B4B">Adult dog formula · Sample pack</text>
+  <line x1="48" y1="116" x2="552" y2="116" stroke="#C9B79C" stroke-width="1.5"/>
+  <text x="48" y="146" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2B2118">INGREDIENTS</text>
+  <text font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3A2E24">
+    <tspan x="48" y="174">Salmon, salmon meal, brown rice, chicken fat (preserved with</tspan>
+    <tspan x="48" y="198">mixed tocopherols), oatmeal, peas, dried beet pulp, natural flavor,</tspan>
+    <tspan x="48" y="222">flaxseed, fish oil, potassium chloride, salt, vitamins, minerals.</tspan>
+  </text>
+  <line x1="48" y1="246" x2="552" y2="246" stroke="#C9B79C" stroke-width="1.5"/>
+  <text x="48" y="276" font-family="Helvetica, Arial, sans-serif" font-size="17" font-weight="700" fill="#2B2118">GUARANTEED ANALYSIS</text>
+  <text font-family="Helvetica, Arial, sans-serif" font-size="16" fill="#3A2E24">
+    <tspan x="48" y="304">Crude protein (min) 24%</tspan><tspan x="320" y="304">Crude fat (min) 14%</tspan>
+    <tspan x="48" y="328">Crude fiber (max) 4%</tspan><tspan x="320" y="328">Moisture (max) 10%</tspan>
+  </text>
+  <text x="48" y="368" font-family="Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#2B2118">Calorie content: 3,520 kcal/kg · 377 kcal/cup</text>
+</svg>
